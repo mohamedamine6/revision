@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4 !important;
+    font-family: Arial, sans-serif;
+
+    /* Centre le contenu */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    background-color: #3498db;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+.name {
+    color: #60db34;
+}
+
+.lists {
+    width: 50%;
+    margin-top: 20px;
+}
